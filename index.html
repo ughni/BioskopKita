@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id" style="scroll-behavior: smooth;">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bioskop | Kita</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Viga&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav>
+    <h1>Bioskop</h1>
+    <ul id="linkMenu">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#now-showing">Sedang Tayang</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <div class="menu">
+      <button class="menu-btn" aria-label="Toggle Menu">
+        <span class="menus"></span>
+        <span class="menus"></span>
+        <span class="menus"></span>
+      </button>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Selamat datang di Bioskop</h2>
+      <p>Temukan film terbaru, ulasan, dan banyak lagi. Pengalaman bioskop Anda dimulai di sini!</p>
+      <a href="#now-showing" class="hero-btn">Jelajahi Sekarang</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="page-section">
+      <div class="section-container">
+        <h2 class="section-title">Tentang Bioskop Kami</h2>
+        <div class="about-content">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=2574&auto=format&fit=crop"
+              alt="Modern cinema hall">
+          </div>
+          <div class="about-text">
+            <h3>Pengalaman Film Terbaik</h3>
+            <p>Bioskop didirikan dengan satu misi: memberikan pengalaman menonton yang tak terlupakan. Dengan teknologi audio-visual termutakhir, kursi yang nyaman, dan pilihan film blockbuster terbaru, kami adalah tujuan utamamu untuk hiburan.</p>
+            <p>Kami lebih dari sekadar bioskop. Kami adalah komunitas para pencinta film. Jelajahi jadwal, baca ulasan, dan temukan film favoritmu berikutnya di sini.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="now-showing" class="page-section">
+      <div class="section-container">
+        <h2 class="section-title">Cari Film</h2>
+        <div class="search-container">
+          <input type="text" id="movieSearchInput" placeholder="Cari judul film...">
+          <button id="btn-search">Search</button>
+        </div>
+        
+        <div id="notification-container"></div>
+        
+        <div class="movie-grid">
+          </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>BIOSKOP</h3>
+        <p>Destinasi utama Anda untuk petualangan sinematik. Temukan, tonton, dan nikmati film-film terbaik.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#now-showing">Movies</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/ugni_mh/" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.689-.073-4.948-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44c0-.795-.645-1.44-1.441-1.44z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-1.924c-.615 0-1.076.252-1.076.888v1.112h3l-.238 3h-2.762v8h-3v-8h-2v-3h2v-1.923c0-2.022 1.064-3.077 3.461-3.077h2.539v3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Bioskop. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <div id="movieDetailModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      </div>
+  </div>
+
+  <script src="./assets/js/javascript.js"></script>
+</body>
+
+</html>
